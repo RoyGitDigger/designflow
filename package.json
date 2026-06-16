@@ -1,0 +1,21 @@
+{
+  "name": "designflow",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "frontend/*",
+    "backend/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=frontend/react-app",
+    "dev:vue": "npm run dev --workspace=frontend/vue-mfe",
+    "dev:backend": "npm start --workspace=backend/mock-server",
+    "build": "npm run build --workspace=frontend/react-app && npm run build --workspace=frontend/vue-mfe",
+    "cdk": "npm run cdk --workspace=backend/cdk",
+    "test": "npm run test --workspace=frontend/react-app"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0"
+  }
+}
